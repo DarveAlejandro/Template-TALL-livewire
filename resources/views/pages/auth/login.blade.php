@@ -40,7 +40,6 @@
                 data-test="login-google-button">
                 {{ __('Google') }}
             </flux:button>
-
         </div>
 
         @if (Route::has('register'))

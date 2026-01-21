@@ -25,7 +25,7 @@ class PermissionSeeder extends Seeder
             'permissions',
         ];
 
-        $defaultPermissions = ['view', 'create', 'update', 'delete'];
+        $defaultPermissions = ['index', 'view', 'create', 'update', 'delete'];
 
         $specificModulesAndPermissions = [
             // 'reports' => ['export', 'download'],
